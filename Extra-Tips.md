@@ -28,16 +28,17 @@ Once you have it run this thing (thanks Hippocritical)
 ```
 docker run --name grafana -d -p 3000:3000 -v /home/usar/sqliteDBs/:/etc/grafana/provisioning/datasources -v /home/usar/grafanaDashboards/:/etc/grafana/provisioning/dashboards/ -e "GF_INSTALL_PLUGINS=frser-sqlite-datasource" grafana/grafana
 ```
-here replace usar with whatever the username of the account is and  if u want to change the ports change 3000:3000 to whatever value u want (change the first thing only tbh)
+here replace user with whatever the username of the account is and  if u want to change the ports change 3000:3000 to whatever value u want (change the first thing only tbh)
 
-Now if you dont have port 3000 opened on your firewall you should prolly do that , if not ssh tunnel into the grafana running machine at least
+Now if you don't have port 3000 opened on your firewall you should prolly do that , if not ssh tunnel into the grafana running machine at least
 then just go to IP:3000 in your browser and tada you should see the grafana login page . Login with credentials admin (both username and password) then u will be prompted to make a new password , and you will finally get into the main grafana page
 
-First to setup a datasource
-Now before you can save the actual thing , you will need to copy over a db from anyone of your instance to the sqliteDBs folder , just to get like a dummy db from one of ur running instances in there to get stuff started (winSCP might be a handy tool for this) , (you might need sudo perms to move the files in the folder)
-Now go to the settingg/clog icon in the left pane and add datasource , look for sqlite and then add ur new db that u moved over , (if it doesnt appear docker stop grafana docker rm grafana docker start grafana).Now in data sources adding page , type in the dir inside the container where the db will be `/etc/grafana/provisioning/datasources/live.sqlite` . with this the data source should be added
+## Setup a datasource
+Now before you can save the actual thing, you will need to copy over a db from anyone of your instance to the `/home/<user>/sqliteDBs/` folder, just to get like a dummy db from one of ur running instances in there to get stuff started. WinSCP might be a handy tool for this, and you might need sudo permissions to move the file to the folder.
+Now in grafana on the left side, open the "burger" menu and navigate to `connections` -> `Add new connection`. You get to see alist of data sources plugins. Install `SQLite`, if it's not already installed. Now Navigate to `Data sources` to add your new db that u moved over. To do this, type in the directory path _inside_ the container where the db will be, eg: `/etc/grafana/provisioning/datasources/live.sqlite` if `live.sqlite` is the db file you just moved. Now the data source should be accessible.
 
-Now we will need to set up the dashboard ofc , so first go to the + button to the left pane, go to import , import json 
+## Setup the dashboard
+To setup the dashboard, go to the + button to the left pane, go to import , import json 
 now for the json file (the actual dashboard ) you will need to find one or make your own one . Leonardvdj has one , dont know if he likes to share it , but thats what i use . get the json file and upload it .in CCE choose the data source u just entered
 
 now you should be seeing the dashboard with the data beautifully displayed 
