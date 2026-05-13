@@ -36,7 +36,7 @@ Absolutely not required. However, will be accepted as a token of appreciation.
 
 If you like to help, you can also use the following links to sign up to various exchanges:
 
-* Binance: Binance: https://www.binance.com/join?ref=C68K26A9 (20% discount on fees)
+* Binance: https://www.binance.com/join?ref=C68K26A9 (20% discount on fees)
 * Kucoin: https://www.kucoin.com/r/af/QBSSS5J2 (20% lifetime discount on trading fees)
 * Gate.io: https://www.gate.io/share/nfinfinity (lifetime 20% discount on trading fees)
 * OKX: https://www.okx.com/join/11749725931 (20% discount on trading fees)
