@@ -1,4 +1,4 @@
-# Nostagia For Infinity ~ iterativ#0983
+# Nostagia For Infinity
 ### Welcome to the NFI Wiki 
 
 Nostagia For Infinity is a strategy for [Freqtrade](https://www.freqtrade.io/en/stable/) (an open source trading bot) developed mainly by Iterativ and supported by the Community at [Discord](https://discord.gg/DeAmv3btxQ).
