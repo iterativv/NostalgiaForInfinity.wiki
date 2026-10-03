@@ -68,7 +68,7 @@ So regarding the choice of VPS , most NFI users here prefers Vultr due to its gr
 [Here is a referral link for Vultr](https://www.vultr.com/?ref=8904923-6G) , This gives you 100 USD of credits to use for 30 days in vultr
 
 For Binance and Kucoin , Vultr tokyo high frequency plans seem to be the most optimal , so I suggest you for the same
-(btw use these referrals to sign up for exchanges if possible to support iterativ : [Bitget](https://bonus.bitget.com/nfinfinity) , [Kucoin](https://www.kucoin.com/r/af/QBSSS5J2) , [Gate]{https://www.gate.com/share/NFINFITY}, [Kraken]{https://proinvite.kraken.com/rrru/hn3g8qxg}, [Bybit]{https://partner.bybit.com/b/nfi}, [OKX]{https://www.okx.com/join/11749725931}, [MEXC]{https://promote.mexc.com/b/nfinfinity}
+(btw use these referrals to sign up for exchanges if possible to support iterativ : [Bitget](https://bonus.bitget.com/nfinfinity) , [Kucoin](https://www.kucoin.com/r/af/QBSSS5J2) , [Gate](https://www.gate.com/share/NFINFITY), [Kraken](https://proinvite.kraken.com/rrru/hn3g8qxg), [Bybit](https://partner.bybit.com/b/nfi), [OKX](https://www.okx.com/join/11749725931), [MEXC](https://promote.mexc.com/b/nfinfinity), [Bybit.EU](https://partner.bybit.eu/b/NFINFINITY), [Bitvavo](https://bitvavo.com/invite?a=D22103A4BC), [HTX](https://www.htx.com/invite/en-us/1f?invite_code=ubpt2223)
 
 
 Now Assuming u chose Vultr , here are the instructions to set things up fast
