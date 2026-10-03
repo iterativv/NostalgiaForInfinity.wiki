@@ -36,17 +36,18 @@ Absolutely not required. However, will be accepted as a token of appreciation.
 
 If you like to help, you can also use the following links to sign up to various exchanges:
 
-* Binance: https://www.binance.com/join?ref=C68K26A9 (20% discount on fees)
 * Kucoin: https://www.kucoin.com/r/af/QBSSS5J2 (20% lifetime discount on trading fees)
-* Gate.io: https://www.gate.io/share/nfinfinity (lifetime 20% discount on trading fees)
+* Gate.io: https://www.gate.com/share/NFINFITY (lifetime 20% discount on trading fees)
+* ByBit: https://partner.bybit.com/b/nfi
+* Bybit.EU: https://partner.bybit.eu/b/NFINFINITY
+* Bitget: https://bonus.bitget.com/nfinfinity (lifetime 20% rebate all, plus 10% discount on spot fees)
+* Kraken: https://proinvite.kraken.com/rrru/hn3g8qxg (lifetime 20% cashback)
 * OKX: https://www.okx.com/join/11749725931 (20% discount on trading fees)
 * MEXC: https://promote.mexc.com/b/nfinfinity (10% discount on trading fees)
-* ByBit: https://partner.bybit.com/b/nfi
-* Bitget: https://bonus.bitget.com/nfinfinity (lifetime 20% rebate all & 10% discount on spot fees)
-* Kraken: https://proinvite.kraken.com/9f1e/cctimhte
-* BitMart: https://www.bitmart.com/invite/nfinfinity (20% lifetime discount on trading fees)
-* HTX: https://www.htx.com/invite/en-us/1f?invite_code=ubpt2223 (Welcome Bonus worth 241 USDT upon completion of a deposit and trade)
 * Bitvavo: https://account.bitvavo.com/create?a=D22103A4BC (no fees for the first € 1000)
+* HTX: https://www.htx.com/invite/en-us/1f?invite_code=ubpt2223 (signup bonuses)
+* Binance: https://www.binance.com/join?ref=C68K26A9 (20% discount on fees)
+* BitMart: https://www.bitmart.com/invite/nfinfinity (20% lifetime discount on trading fees)
 
 For VPS:
 * Vultr: https://www.vultr.com/?ref=8904923-6G
