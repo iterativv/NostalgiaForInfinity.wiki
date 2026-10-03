@@ -5,7 +5,7 @@ This section will cover things required to actually run Freqtrade / NFI , such a
 Depending upon your OS , Freqtrade installation can differ to quite an extent . There are primarily 2 ways to do it either installing natively to your OS or using Docker . If you are really constrained with the resources you have go the native route , but it is highly recommended to use the Docker Installation since majority of the users use it and most development will be catering to that user base , plus its easier to get everything else configured once you have Docker Setup . You can check the [Freqtrade docs](https://www.freqtrade.io/en/stable/installation/) for the other methods , we will be covering the docker method of things for the sake of keeping things simple. 
 
 ### Native Installation
-If you go with a lower end machine and you dont have enough swap allocated , you might want to check out the Native Installation , since now docker seems to be struggling with a 1GB ram system . You can find more instructions [over here](https://github.com/iterativv/NostalgiaForInfinity/wiki/Extra-Tips#native-installation)
+If you go with a lower end machine and you don't have enough swap allocated , you might want to check out the Native Installation , since now docker seems to be struggling with a 1GB ram system . You can find more instructions [over here](https://github.com/iterativv/NostalgiaForInfinity/wiki/Extra-Tips#native-installation)
 ## Docker Installation
 This is also be going to vary a bit depending on your OS , but once you have docker installed things should be easy.
 
@@ -68,7 +68,7 @@ So regarding the choice of VPS , most NFI users here prefers Vultr due to its gr
 [Here is a referral link for Vultr](https://www.vultr.com/?ref=8904923-6G) , This gives you 100 USD of credits to use for 30 days in vultr
 
 For Binance and Kucoin , Vultr tokyo high frequency plans seem to be the most optimal , so I suggest you for the same
-(btw use these referrals to sign up for exchanges if possible to support iterativ : [Binance](https://accounts.binance.com/en/register?ref=37365811) , [Kucoin](https://www.kucoin.com/ucenter/signup?rcode=rJTLZ9K) , [Huobi]{https://www.huobi.com/en-us/topic/double-reward/?invite_code=ubpt2223}
+(btw use these referrals to sign up for exchanges if possible to support iterativ : [Bitget](https://bonus.bitget.com/nfinfinity) , [Kucoin](https://www.kucoin.com/r/af/QBSSS5J2) , [Gate]{https://www.gate.com/share/NFINFITY}, [Kraken]{https://proinvite.kraken.com/rrru/hn3g8qxg}, [Bybit]{https://partner.bybit.com/b/nfi}, [OKX]{https://www.okx.com/join/11749725931}, [MEXC]{https://promote.mexc.com/b/nfinfinity}
 
 
 Now Assuming u chose Vultr , here are the instructions to set things up fast
